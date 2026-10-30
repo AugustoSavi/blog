@@ -25,6 +25,7 @@ package-lock.json
 # Misc
 _sass/vendors
 assets/js/dist
-GEMINI.md
+AGENTS.md
 codigos
 skills
+eval.java
